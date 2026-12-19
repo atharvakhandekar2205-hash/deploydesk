@@ -83,33 +83,36 @@ Add genuine screenshots to `screenshots/` and embed them here before submission,
 ## Security notes
 Never commit `.env`, database credentials or JWT secrets. Use a unique production secret and restrict MongoDB network access appropriately before deployment.
 
-Application Screenshots
+## Application Screenshots
 
-Below are screenshots of the DeployDesk application, showcasing its interface and functionality.
-
-Screenshot Gallery
 <p align="center">
-  
-  <img src="screenshots/screenshot-2.png" width="48%" />
+  <img src="./screenshots/screenshot-1.png" width="48%" alt="DeployDesk screenshot 1">
+  <img src="./screenshots/screenshot-2.png" width="48%" alt="DeployDesk screenshot 2">
 </p>
 
 <p align="center">
-  <img src="screenshots/screenshot-3.png" width="48%" />
-  <img src="screenshots/screenshot-4.png" width="48%" />
-</p>
-
-
-<p align="center">
-  <img src="screenshots/screenshot-5.png" width="48%" />
-  <img src="screenshots/screenshot-6.png" width="48%" />
+  <img src="./screenshots/screenshot-3.png" width="48%" alt="DeployDesk screenshot 3">
+  <img src="./screenshots/screenshot-4.png" width="48%" alt="DeployDesk screenshot 4">
 </p>
 
 <p align="center">
-  <img src="screenshots/screenshot-7.png" width="48%" />
-  <img src="screenshots/screenshot-8.png" width="48%" />
+  <img src="./screenshots/screenshot-5.png" width="48%" alt="DeployDesk screenshot 5">
+  <img src="./screenshots/screenshot-6.png" width="48%" alt="DeployDesk screenshot 6">
 </p>
 
+<p align="center">
+  <img src="./screenshots/screenshot-7.png" width="48%" alt="DeployDesk screenshot 7">
+  <img src="./screenshots/screenshot-8.png" width="48%" alt="DeployDesk screenshot 8">
+</p>
 
+<p align="center">
+  <img src="./screenshots/screenshot-9.png" width="48%" alt="DeployDesk screenshot 9">
+  <img src="./screenshots/screenshot-10.png" width="48%" alt="DeployDesk screenshot 10">
+</p>
+
+<p align="center">
+  <img src="./screenshots/screenshot-11.png" width="48%" alt="DeployDesk screenshot 11">
+</p>
 
 Security Notes
 
