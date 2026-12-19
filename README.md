@@ -109,15 +109,7 @@ Screenshot Gallery
   <img src="screenshots/screenshot-8.png" width="48%" />
 </p>
 
-<p align="center">
-  <img src="screenshots/screenshot-9.png" width="48%" />
-  <img src="screenshots/screenshot-10.png" width="48%" />
-</p>
 
-<p align="center">
-  <img src="screenshots/screenshot-11.png" width="48%" />
-  <img src="screenshots/screenshot-12.png" width="48%" />
-</p>
 
 Security Notes
 
