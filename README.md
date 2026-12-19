@@ -83,19 +83,76 @@ Add genuine screenshots to `screenshots/` and embed them here before submission,
 ## Security notes
 Never commit `.env`, database credentials or JWT secrets. Use a unique production secret and restrict MongoDB network access appropriately before deployment.
 
-## Application Screenshots
+Application Screenshots
 
-### Authentication
-![Login](screenshots/01-login.png)
+The following screenshots demonstrate the DeployDesk application interface and its functionality.
 
-### Dashboard
-![Dashboard](screenshots/02-dashboard.png)
+Screenshot Gallery
 
-### Services Management
-![Services](screenshots/03-services.png)
 
-### Deployment Tracking
-![Deployments](screenshots/04-deployments.png)
 
-### Incident Management
-![Incidents](screenshots/05-incidents.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
