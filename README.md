@@ -89,7 +89,7 @@ Below are screenshots of the DeployDesk application, showcasing its interface an
 
 Screenshot Gallery
 <p align="center">
-  <img src="screenshots/screenshot-1.png" width="48%" />
+  
   <img src="screenshots/screenshot-2.png" width="48%" />
 </p>
 
