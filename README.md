@@ -118,6 +118,22 @@ Security Notes
 * Restrict MongoDB network access.
 * Keep sensitive configuration in environment variables.
 
+CodeZero (Code0) — AI Development Workflow
+
+Requirement acknowledgement: CodeZero was part of the development workflow specified in the assessment.
+
+I attempted to configure the CodeZero VS Code extension and complete its Frigga account authentication. However, the browser-based authentication process did not complete successfully, even after granting the requested permission.
+
+As a result, I could not verify a working CodeZero session or honestly attribute any implementation, debugging, refactoring, or testing activities to the extension.
+
+Independent development and verification:
+
+* Implemented the MERN application and its core functionality.
+* Created backend API tests and verified that all 17 automated tests passed.
+* Documented the application architecture, setup instructions, features, and limitations.
+* Added application screenshots to make the implementation easy to review.
+
+I am disclosing this limitation transparently rather than reporting unverified AI-assisted activities.
 
 
 
