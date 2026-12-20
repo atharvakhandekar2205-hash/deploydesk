@@ -1,5 +1,15 @@
 # DeployDesk — Deployment & Incident Management
 
+🚀 Live Demo
+
+🌐 Production Application: https://deploydesk-five.vercel.app
+
+⚙️ Backend API Health: https://deploydesk-api.onrender.com/api/health
+
+💻 GitHub Repository: https://github.com/atharvakhandekar2205-hash/deploydesk
+
+DeployDesk is a full-stack deployment management platform built with React, Node.js, Express and MongoDB.
+
 DeployDesk is a MERN-stack workspace for engineering teams to record services, track deployment outcomes and manage incidents in one place. It is a practical deployment-operations tracker with manually maintained service status and team-entered deployment records; it does **not** connect to cloud providers or execute deployments.
 
 ## Features
